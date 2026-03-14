@@ -1,0 +1,10 @@
+.page {
+  padding-top: 84px;
+  padding-bottom: 124px;
+}
+
+.error {
+  margin-top: 24px;
+  text-align: center;
+  color: #d92d20;
+}

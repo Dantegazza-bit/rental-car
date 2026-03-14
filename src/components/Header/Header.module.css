@@ -1,0 +1,42 @@
+.header {
+  background-color: var(--color-bg-page);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inner {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--color-text-main);
+}
+
+.logo span {
+  color: var(--color-primary);
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.link,
+.active {
+  font-size: 16px;
+  line-height: 1.25;
+  color: var(--color-text-main);
+  transition: color 0.2s ease;
+}
+
+.link:hover,
+.active {
+  color: var(--color-primary);
+}
